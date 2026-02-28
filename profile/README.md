@@ -4,7 +4,7 @@ PlaceXR is an open-source research project that leverages mixed reality (XR) to 
 
 ## Repositories
 
-### XR-PALS App
+### 🔗 [XR-PALS App](https://forms.gle/tWa9B7LgPGHihvW29)
 
 The main XR application providing the mixed-reality interface for configuring and interacting with the LPS.
 
