@@ -8,18 +8,38 @@ PlaceXR is an open-source research project that uses mixed reality (XR) to simpl
 
 The main XR application providing the mixed-reality interface for configuring the LPS.
 
-### [XR-PALS Wizard](https://github.com/placexr-de/xrpals.wizard)
-
-A web-based wizard for setting up the LPS, synchronizing them with Crazyflie, and inspecting live positioning data, with or without the XR-PALS app.
-
 ### [LPS Node Case](https://github.com/placexr-de/lps-node-case)
 
 A 3D-printable case for LPS nodes that improves handling.
 
-### [XR-PALS Middleware](https://github.com/placexr-de/xrpals.middleware)
+<table border="0" style="border: none; border-collapse: collapse;">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/placexr-de/xrpals.wizard">XR-PALS Wizard</a></h3>
+      <p>A web-based wizard for setting up the LPS, synchronizing it with Crazyflie, and inspecting live positioning data, with or without the XR-PALS app.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/placexr-de/xrpals.middleware">XR-PALS Middleware</a></h3>
+      <p>This middleware provides the limited core functionality for transferring XR-PALS position data to the host PC.</p>
+    </td>
+  </tr>
+</table>
 
-This middleware provides the core functionality for transferring XR-PALS position data to the host PC. 
-It does not handle LPS node synchronization; use the XR-PALS Wizard instead.
+
+| Feature | XR-PALS Wizard | Middleware |
+|---|:---:|:---:|
+| Guided setup workflow | ✓ | |
+| Anchor placement reference | ✓ | |
+| XR-PALS data reception | ✓ | ✓ |
+| Manual YAML upload | ✓ | ✓ |
+| Anchor review and editing | ✓ | |
+| 3D environment preview | ✓ | |
+| LPS synchronization | ✓ | |
+| Live headset tracking | ✓ | |
+| Placement guidance | ✓ | |
+| API | ✓ | ✓ |
+| UI | Web-based GUI | Terminal |
+
 
 ## Get Involved
 
